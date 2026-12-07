@@ -21,7 +21,7 @@ Me formo en Administración de Sistemas Informáticos en Red (ASIR) y en un más
 ![Cisco](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat&logo=cisco&logoColor=white)
 ![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=flat&logo=wazuh&logoColor=white)
 ![ServiceNow](https://img.shields.io/badge/ServiceNow-62D84E?style=flat&logo=servicenow&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira_Service_Management-0052CC?style=flat&logo=jira&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira_Service_Management-0052CC?style=flat)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/MySQL%2FMariaDB-003545?style=flat&logo=mariadb&logoColor=white)
